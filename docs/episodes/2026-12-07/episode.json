@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-07",
+  "title": "Apigee X’s MCP limits, regional Agent Gateway preview, and Entra ID feeds",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Google Cloud. December seventh, twenty twenty-six. Apigee X changes how it limits tools, two regions get an Agent Gateway preview, and SecOps adds an authentication option."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Apigee X MCP capacity",
+      "Apigee X replaced its fixed one-thousand-tool cap with size limits for the OpenAPI specification, proxy bundle, and tool-list response per hostname. Existing proxies need a new revision to use the change. Clients don't need any changes, and this doesn't apply to Apigee hybrid.",
+      "Apigee X: expanded MCP tool capacity",
+      "https://docs.cloud.google.com/apigee/docs/release-notes#December_07_2026",
+      "Feature"
+    ],
+    [
+      "Regional Agent Gateway",
+      "Regional internal and external application load balancers can act as Agent Gateways in preview. Availability is limited to the Belgium and Iowa regions. Google lists this in two product sections, but it's one release and distinct from the earlier Kubernetes Engine gateway preview.",
+      "Google Cloud: Agent Gateway for application load balancers",
+      "https://docs.cloud.google.com/load-balancing/docs/agent-gateway",
+      "Preview"
+    ],
+    [
+      "Entra ID for Event Hub feeds",
+      "Microsoft Entra ID service-principal authentication is now generally available for Azure Event Hub feeds in Google SecOps. It works in both the interface and the feed management API. Existing connection strings still work, so this is another option, not a migration deadline.",
+      "Google SecOps: Microsoft Entra ID authentication for Event Hub feeds",
+      "https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_07_2026",
+      "Generally available"
+    ],
+    [
+      "One More Byte",
+      "On December seventh, nineteen seventy-two, Apollo Seventeen lifted off on the Saturn Five's first nighttime launch. There's a change window I'd gladly stay up for.",
+      "NASA: Apollo 17 launch",
+      "https://science.nasa.gov/resource/apollo-17-launch/",
+      "Tech history"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in Google Cloud."
+    ]
+  ],
+  "duration": 99.213061,
+  "audio": "previously-in-google-cloud-2026-12-07.mp3",
+  "sha256": "ebae6a4a7d62583c5180e5312e9602993427f29e5b8f661a3d4730c83ed56a58",
+  "script_sha": "f2c0d338ee5fc8b6914957654a97bf408b994a171eebf98dba716b451091ae29"
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "title": "Physical MySQL migrations, automatic metrics scopes, and Dataform labels",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Google Cloud. December fourth, twenty twenty-six. Google adds a physical migration option for MySQL, a preview for metrics scopes, and custom job labels for Dataform."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "MySQL physical migration",
+      "Google's Database Migration Service can use Percona XtraBackup physical files to migrate an external MySQL eight point four database into Cloud SQL for MySQL. The update shows up under both products, but it's one feature. Start by testing the physical import against a representative backup before setting a cutover date.",
+      "Database Migration Service: physical XtraBackup migration",
+      "https://docs.cloud.google.com/database-migration/docs/mysql/migrate-with-physical-xtrabackup",
+      "Feature"
+    ],
+    [
+      "Cloud Monitoring metrics scopes",
+      "In preview, Cloud Monitoring can automatically keep a management project's metrics scope in sync with its member projects, if quota allows. Confirm which projects are actually in scope before relying on that dashboard for alert coverage.",
+      "Cloud Monitoring metrics scopes for management projects",
+      "https://docs.cloud.google.com/monitoring/settings/metrics-scope-for-management-projects",
+      "Preview"
+    ],
+    [
+      "Dataform BigQuery job labels",
+      "Dataform core three point one point three and later can attach your own labels to the BigQuery jobs it runs. That makes it easier to identify which jobs belong to a pipeline when you look through job history.",
+      "Dataform: labeling BigQuery jobs",
+      "https://docs.cloud.google.com/dataform/docs/label-bigquery-jobs",
+      "Generally available"
+    ],
+    [
+      "One More Byte",
+      "On December fourth, nineteen ninety-eight, space shuttle Endeavour launched carrying Unity, an early International Space Station module. For once, adding a node really did require a launch window.",
+      "NASA: STS-88 carries Unity",
+      "https://www.nasa.gov/mission/sts-88/",
+      "Tech history"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in Google Cloud."
+    ]
+  ],
+  "duration": 92.656327,
+  "audio": "previously-in-google-cloud-2026-12-04.mp3",
+  "sha256": "b22142a7a2aa220a9ff9a0e3ef2b236754ca0b5e4db4ac20cf2757acc6c44b63",
+  "script_sha": "9ced467f83f0747db479d9a2f7ef0f554e63adc56e2a132a04a5185b31f77f6c"
+}

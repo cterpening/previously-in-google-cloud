@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "title": "Looker’s upgrade deadline, post-quantum mesh TLS, and CDN images",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Google Cloud. December second, twenty twenty-six. Looker has an upgrade deadline, an in-cluster mesh release changes its TLS default, and Cloud CDN can transform images at the edge."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Retirement Watch: Looker",
+      "If you self-host Looker Original, put December sixteenth on the calendar. December second is when Google stopped shipping updated builds for customer-hosted editions other than twenty-six point twenty-four and twenty-six point eighteen Extended Support Release. Upgrade manually before December sixteenth. Google-hosted Looker follows a separate automatic maintenance schedule. Either way, test dashboards, schedules, embedded reports, and database connections after the update.",
+      "Looker maintenance and upgrade targets",
+      "https://docs.cloud.google.com/looker/docs/release-notes",
+      "Fourteen days out"
+    ],
+    [
+      "Cloud Service Mesh",
+      "Cloud Service Mesh one point thirty-two is available for in-cluster installation. This release enables hybrid post-quantum key exchange over TLS one point three by default. Before rolling it out broadly, check your client compatibility and keep the scope in mind: this is the in-cluster version, not a blanket change across every mesh deployment.",
+      "Cloud Service Mesh December 2 release notes",
+      "https://docs.cloud.google.com/release-notes#December_02_2026",
+      "Released"
+    ],
+    [
+      "Cloud CDN image optimization",
+      "Cloud CDN can now resize, crop, and convert images at the edge. The generally available feature also supports content provenance credentials. Check the pricing and compare origin load before and after turning it on.",
+      "Cloud CDN image optimization",
+      "https://docs.cloud.google.com/cdn/docs/release-notes#December_02_2026",
+      "Generally available"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in Google Cloud."
+    ]
+  ],
+  "duration": 96.261224,
+  "audio": "previously-in-google-cloud-2026-12-02.mp3",
+  "sha256": "ec5ff4fa2141385de2c569e6d605ebc72f9502ea89c6cda38b91d5531c32cc16",
+  "script_sha": "b3bf9186122f3381b1f34004669e5ce50119980461fccdca479ac55e9fc190b7"
+}

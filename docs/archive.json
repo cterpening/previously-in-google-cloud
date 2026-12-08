@@ -1,0 +1,52 @@
+{
+  "show": "Previously in Google Cloud",
+  "start": "2026-12-01",
+  "through": "2026-12-07",
+  "episodes": [
+    {
+      "date": "2026-12-01",
+      "title": "Spark\u2019s new timeout, Spanner graphs, and the BigQuery Drive preview",
+      "duration": 148.48,
+      "audio": "previously-in-google-cloud-2026-12-01.mp3",
+      "sha256": "2ce16b505b19e7d3bfaa76d1b62b58b68a58a9d402f46c1817ad09b4ae34b69a"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Looker\u2019s upgrade deadline, post-quantum mesh TLS, and CDN images",
+      "duration": 96.261224,
+      "audio": "previously-in-google-cloud-2026-12-02.mp3",
+      "sha256": "ec5ff4fa2141385de2c569e6d605ebc72f9502ea89c6cda38b91d5531c32cc16"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Workbench drops its legacy Gemini CLI, plus Apigee X and Cloud Tasks",
+      "duration": 99.73551,
+      "audio": "previously-in-google-cloud-2026-12-03.mp3",
+      "sha256": "b249d7567fccb25236459d984fa667b4e59461ebfdacc51e7ad6c0a3b6d548d0"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Physical MySQL migrations, automatic metrics scopes, and Dataform labels",
+      "duration": 92.656327,
+      "audio": "previously-in-google-cloud-2026-12-04.mp3",
+      "sha256": "b22142a7a2aa220a9ff9a0e3ef2b236754ca0b5e4db4ac20cf2757acc6c44b63"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Google SecOps: group-mapping fix, finer permissions, and a parser catalog",
+      "duration": 88.633469,
+      "audio": "previously-in-google-cloud-2026-12-06.mp3",
+      "sha256": "b048e58feab2c4e21480281ccaa3cf1e653608bdd8b30e195c787c5da1f43a92"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Apigee X\u2019s MCP limits, regional Agent Gateway preview, and Entra ID feeds",
+      "duration": 99.213061,
+      "audio": "previously-in-google-cloud-2026-12-07.mp3",
+      "sha256": "ebae6a4a7d62583c5180e5312e9602993427f29e5b8f661a3d4730c83ed56a58"
+    }
+  ],
+  "no_episode": [
+    "2026-12-05"
+  ]
+}

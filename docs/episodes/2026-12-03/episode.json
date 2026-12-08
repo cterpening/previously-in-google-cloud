@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-03",
+  "title": "Workbench drops its legacy Gemini CLI, plus Apigee X and Cloud Tasks",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Google Cloud. December third, twenty twenty-six. There’s an image change for Workbench, a rolling Apigee X update, and a new integration option for Cloud Tasks."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Workbench CLI change",
+      "The legacy Gemini CLI and its JupyterLab launcher are gone from new Agent Platform Workbench virtual machine and custom container images. Google points to the Antigravity CLI on eligible Debian twelve images. Check startup scripts and notebooks before replacing an image. This doesn't remove Gemini CLI everywhere.",
+      "Agent Platform Workbench release notes",
+      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/workbench/release-notes#December_03_2026",
+      "Removed from new images"
+    ],
+    [
+      "Apigee X rollout",
+      "Google began rolling out a new Apigee X build with composite keys for semantic caching and stricter certificate and hostname verification. Review your cache keys so different tenants, users, and models stay separated. Rollout can take four or more business days across zones, so check your deployed version.",
+      "Apigee X December 3 release notes",
+      "https://docs.cloud.google.com/apigee/docs/release-notes#December_03_2026",
+      "Managed rollout"
+    ],
+    [
+      "Cloud Tasks connector",
+      "The Cloud Tasks connector for Google Cloud integrations is generally available. It can manage distributed task execution and delivery from an integration workflow. It's the connector, not the underlying Cloud Tasks service, that reached general availability.",
+      "Integration Connectors release notes",
+      "https://docs.cloud.google.com/integration-connectors/docs/release-notes#December_03_2026",
+      "Generally available"
+    ],
+    [
+      "One More Byte",
+      "In nineteen seventy-three, Pioneer Ten made its closest approach to Jupiter on December third. A database person might ask if NASA remembered to set the flyby to read-only.",
+      "NASA: Pioneer 10 approaches Jupiter",
+      "https://science.nasa.gov/missions/pioneer/pioneer-10-sends-last-signal/",
+      "Tech history"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in Google Cloud."
+    ]
+  ],
+  "duration": 99.73551,
+  "audio": "previously-in-google-cloud-2026-12-03.mp3",
+  "sha256": "b249d7567fccb25236459d984fa667b4e59461ebfdacc51e7ad6c0a3b6d548d0",
+  "script_sha": "22bdc6a01d466c88ab886d0a7bb132a75f5af3d9b884c3d8cb3ca6157809f47d"
+}

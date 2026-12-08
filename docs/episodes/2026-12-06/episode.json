@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "title": "Google SecOps: group-mapping fix, finer permissions, and a parser catalog",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Google Cloud. December sixth, twenty twenty-six. This short edition covers a Google SecOps settings fix, a permissions preview, and a new parser catalog."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Re-save environment defaults",
+      "If you previously selected all current environments under default access settings in Google SecOps, re-save the setting after the update reaches your tenant. Google says the old selection could save a placeholder rather than capture the environments. The first wave starts December sixth; the second follows December thirteenth. Saving takes a snapshot of the environments your administrator can access.",
+      "Google SecOps: December 6 group-mapping fix",
+      "https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_06_2026",
+      "Staged fix"
+    ],
+    [
+      "Finer-grained case permissions",
+      "Google SecOps is also previewing finer-grained access controls for investigation and enhanced Cases. It checks permissions for individual actions, instead of requiring a whole group of legacy permissions. Review roles as the rollout reaches you, since a user with just part of the old set may gain an action they couldn't take before. The rollout is staged into January.",
+      "Google SecOps: December 6 access-control preview",
+      "https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_06_2026",
+      "Public preview"
+    ],
+    [
+      "Parser catalog",
+      "Content Hub now lets you browse and inspect log types and their parsers. If you're onboarding a data source, check parser availability and ingestion status in the catalog before starting a custom parser.",
+      "Google SecOps: December 6 parser catalog",
+      "https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_06_2026",
+      "Feature"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in Google Cloud."
+    ]
+  ],
+  "duration": 88.633469,
+  "audio": "previously-in-google-cloud-2026-12-06.mp3",
+  "sha256": "b048e58feab2c4e21480281ccaa3cf1e653608bdd8b30e195c787c5da1f43a92",
+  "script_sha": "00caf8df655e549ca3771d56f6ae8ab0721836341fa8aae4f3f06ea578a236c7"
+}
