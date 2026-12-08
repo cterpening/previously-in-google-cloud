@@ -1,0 +1,46 @@
+{
+  "title": "Spark’s new timeout, Spanner graphs, and the BigQuery Drive preview",
+  "date": "2026-12-01",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Google Cloud. December first, twenty twenty-six. Spark gets a shorter clock, Spanner gets a visual graph editor, and BigQuery previews a way to work with files in Google Drive."
+    ],
+    [
+      "About the show",
+      "This is an independent pilot with AI-generated narration. The creator wanted a short briefing he could listen to at the gym or at the start of his workday."
+    ],
+    [
+      "Spark: a one-hour default",
+      "First, if you're trying runtime four point oh on Google's managed Spark service, check the clock. Batches and interactive sessions now get one hour by default if you don't set a time to live. The older runtimes listed in Google's announcement default to four hours. And the new one-hour clock starts at submission, not when your code starts running. So if a job spends fifteen minutes waiting for provisioning, it has about forty-five minutes left. For anything that needs longer, set the time to live explicitly and test it with a representative run.",
+      "Managed Spark 4.0 runtime and timeout",
+      "https://docs.cloud.google.com/managed-spark/docs/concepts/versions/spark-runtime-4.0",
+      "Default change"
+    ],
+    [
+      "Spanner: visual graph modeling",
+      "Next, visual graph modeling in Spanner Studio is generally available. If you're building a graph around existing tables, the editor can generate the statements for the graph schema. If you're starting without tables, you can sketch the graph first and get statements for both the tables and the graph. Think of it as a faster way to draft a schema, not a reason to skip reviewing the generated changes.",
+      "Spanner release notes: visual graph modeling",
+      "https://docs.cloud.google.com/spanner/docs/release-notes/#December_01_2026",
+      "Generally available"
+    ],
+    [
+      "BigQuery: Google Drive files in preview",
+      "And in BigQuery, Google is previewing a way to list and fetch metadata for unstructured files in Google Drive, then pass file references to supported multimodal analysis functions. The access is tied to Google Account credentials. It's also an allowlisted preview, so don't assume it will work in every project or build a production dependency around it yet.",
+      "Google Cloud release notes: December 1 BigQuery preview",
+      "https://docs.cloud.google.com/release-notes#December_01_2026",
+      "Allowlisted preview"
+    ],
+    [
+      "One More Byte",
+      "One More Byte. In nineteen thirteen, Ford put a moving assembly line to work at Highland Park. Instead of workers moving around the car, the work came to them. So technically, Ford had a pipeline before any of us could blame YAML for breaking it.",
+      "Ford: the moving assembly line",
+      "https://corporate.ford.com/articles/history/moving-assembly-line/",
+      "Tech history"
+    ],
+    [
+      "Close",
+      "Sources and the full transcript are on the episode page. That's Previously in Google Cloud."
+    ]
+  ]
+}
