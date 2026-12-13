@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Google Cloud</title>
+    <link>https://cterpening.github.io/previously-in-google-cloud/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-google-cloud/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. What changed across Google Cloud, who is affected, and what to check next. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in Google Cloud</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Google Cloud</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-google-cloud/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Bigtable’s in-memory tier goes GA</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: Bigtable’s in-memory tier goes GA. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:08:04 +0000</pubDate>
+      <itunes:duration>00:01:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-11.mp3" length="1196027" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>A4 gets Hyperdisk Throughput and External Exposure goes GA</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: A4 gets Hyperdisk Throughput and External Exposure goes GA. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:09:53 +0000</pubDate>
+      <itunes:duration>00:02:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-10.mp3?v=fc2f09fcfbb2" length="1608685" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Apigee’s Valkey cutover, Distributed Cloud patches, and BigQuery bits</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: Apigee’s Valkey cutover, Distributed Cloud patches, and BigQuery bits. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-09/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:48:02 +0000</pubDate>
+      <itunes:duration>00:02:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-09.mp3" length="1710221" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>AlloyDB’s new console default, Apigee upgrades, and Dataflow worker choices</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: AlloyDB’s new console default, Apigee upgrades, and Dataflow worker choices Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-08/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-08/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:05:32 +0000</pubDate>
+      <itunes:duration>00:02:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-08.mp3" length="1569840" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Apigee X’s MCP limits, regional Agent Gateway preview, and Entra ID feeds</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-07/</link>
+      <description>December 7, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-07/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-07/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
+      <itunes:duration>00:01:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-07.mp3" length="1191473" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Google SecOps: group-mapping fix, finer permissions, and a parser catalog</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-06/</link>
+      <description>December 6, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-06/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-06/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
+      <itunes:duration>00:01:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-06.mp3" length="1064460" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Physical MySQL migrations, automatic metrics scopes, and Dataform labels</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-04/</link>
+      <description>December 4, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-04/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-04/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
+      <itunes:duration>00:01:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-04.mp3" length="1112804" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Workbench drops its legacy Gemini CLI, plus Apigee X and Cloud Tasks</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-03/</link>
+      <description>December 3, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-03/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-03/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
+      <itunes:duration>00:01:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-03.mp3" length="1197728" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Looker’s upgrade deadline, post-quantum mesh TLS, and CDN images</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-02/</link>
+      <description>December 2, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-02/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-02/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
+      <itunes:duration>00:01:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-02.mp3" length="1155991" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Previously in Google Cloud</title>
+      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: An independent Google Cloud audio briefing. Listen to the December 1, 2026 episode or read the transcript. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-01/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
+      <itunes:duration>00:02:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-01.mp3" length="1782718" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
