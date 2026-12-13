@@ -17,8 +17,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Bigtable’s in-memory tier goes GA</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-11/</link>
-      <description>December 11, 2026 coverage: Bigtable’s in-memory tier goes GA. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-11/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-11/</link>
+      <description>&lt;p&gt;December 11, 2026 coverage: Bigtable’s in-memory tier goes GA. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/release-notes#December_11_2026&quot;&gt;Google Cloud: December 11 release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/bigtable/docs/release-notes&quot;&gt;Google Cloud: Bigtable release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/kubernetes-engine/docs/security-bulletins&quot;&gt;Google Cloud: GKE security bulletins&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-11/</guid>
       <pubDate>Sat, 12 Dec 2026 08:08:04 +0000</pubDate>
       <itunes:duration>00:01:40</itunes:duration>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>A4 gets Hyperdisk Throughput and External Exposure goes GA</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-10/</link>
-      <description>December 10, 2026 coverage: A4 gets Hyperdisk Throughput and External Exposure goes GA. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-10/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-10/</link>
+      <description>&lt;p&gt;December 10, 2026 coverage: A4 gets Hyperdisk Throughput and External Exposure goes GA. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/compute/docs/release-notes&quot;&gt;Google Cloud: Compute Engine release notes for December 10&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/compute/docs/disks/hd-types/hyperdisk-throughput&quot;&gt;Google Cloud: Hyperdisk Throughput characteristics&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/security-command-center/docs/release-notes/&quot;&gt;Google Cloud: December 10 Security Command Center release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/sql/docs/mandatory-maintenance&quot;&gt;Google Cloud: Mandatory Cloud SQL maintenance&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 08:09:53 +0000</pubDate>
       <itunes:duration>00:02:14</itunes:duration>
@@ -37,8 +37,8 @@
     </item>
     <item>
       <title>Apigee’s Valkey cutover, Distributed Cloud patches, and BigQuery bits</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-09/</link>
-      <description>December 9, 2026 coverage: Apigee’s Valkey cutover, Distributed Cloud patches, and BigQuery bits. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-09/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-09/</link>
+      <description>&lt;p&gt;December 9, 2026 coverage: Apigee’s Valkey cutover, Distributed Cloud patches, and BigQuery bits. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-09/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/apigee/docs/hybrid/release-notes&quot;&gt;Google Cloud: Apigee hybrid 1.16.16 release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/apigee/docs/hybrid/v1.16/upgrade&quot;&gt;Google Cloud: Upgrade Apigee hybrid to 1.16.16&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/distributed-cloud/connected/latest/docs/release-notes&quot;&gt;Google Cloud: Distributed Cloud connected release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/bigquery/docs/release-notes&quot;&gt;Google Cloud: BigQuery release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions#bit_and&quot;&gt;Google Cloud: BigQuery bitwise aggregate reference&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/gemini-enterprise/client/team/release-notes&quot;&gt;Google Cloud: Gemini Team release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/gemini-enterprise/client/enterprise/release-notes&quot;&gt;Google Cloud: Gemini Enterprise release notes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-09/</guid>
       <pubDate>Thu, 10 Dec 2026 10:48:02 +0000</pubDate>
       <itunes:duration>00:02:22</itunes:duration>
@@ -47,8 +47,8 @@
     </item>
     <item>
       <title>AlloyDB’s new console default, Apigee upgrades, and Dataflow worker choices</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-08/</link>
-      <description>December 8, 2026 coverage: AlloyDB’s new console default, Apigee upgrades, and Dataflow worker choices Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-08/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-08/</link>
+      <description>&lt;p&gt;December 8, 2026 coverage: AlloyDB’s new console default, Apigee upgrades, and Dataflow worker choices Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-08/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/alloydb/docs/release-notes#December_08_2026&quot;&gt;AlloyDB release notes: Private Service Connect becomes the console default&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/release-notes#December_08_2026&quot;&gt;Google Cloud December 8 release notes: Apigee hybrid and Emulator updates&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/apigee/docs/release/known-issues&quot;&gt;Apigee known issues: JavaCallout outbound HTTPS&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/dataflow/docs/release-notes#December_08_2026&quot;&gt;Dataflow release notes: selectable machine families&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-08/</guid>
       <pubDate>Wed, 09 Dec 2026 08:05:32 +0000</pubDate>
       <itunes:duration>00:02:11</itunes:duration>
@@ -57,8 +57,8 @@
     </item>
     <item>
       <title>Apigee X’s MCP limits, regional Agent Gateway preview, and Entra ID feeds</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-07/</link>
-      <description>December 7, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-07/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-07/</link>
+      <description>&lt;p&gt;December 7, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-07/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/apigee/docs/release-notes#December_07_2026&quot;&gt;Apigee X: expanded MCP tool capacity&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/load-balancing/docs/agent-gateway&quot;&gt;Google Cloud: Agent Gateway for application load balancers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_07_2026&quot;&gt;Google SecOps: Microsoft Entra ID authentication for Event Hub feeds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://science.nasa.gov/resource/apollo-17-launch/&quot;&gt;NASA: Apollo 17 launch&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-07/</guid>
       <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
       <itunes:duration>00:01:39</itunes:duration>
@@ -67,8 +67,8 @@
     </item>
     <item>
       <title>Google SecOps: group-mapping fix, finer permissions, and a parser catalog</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-06/</link>
-      <description>December 6, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-06/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-06/</link>
+      <description>&lt;p&gt;December 6, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-06/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_06_2026&quot;&gt;Google SecOps: December 6 group-mapping fix&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-06/</guid>
       <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
       <itunes:duration>00:01:29</itunes:duration>
@@ -77,8 +77,8 @@
     </item>
     <item>
       <title>Physical MySQL migrations, automatic metrics scopes, and Dataform labels</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-04/</link>
-      <description>December 4, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-04/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-04/</link>
+      <description>&lt;p&gt;December 4, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-04/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/database-migration/docs/mysql/migrate-with-physical-xtrabackup&quot;&gt;Database Migration Service: physical XtraBackup migration&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/monitoring/settings/metrics-scope-for-management-projects&quot;&gt;Cloud Monitoring metrics scopes for management projects&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/dataform/docs/label-bigquery-jobs&quot;&gt;Dataform: labeling BigQuery jobs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.nasa.gov/mission/sts-88/&quot;&gt;NASA: STS-88 carries Unity&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-04/</guid>
       <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
       <itunes:duration>00:01:33</itunes:duration>
@@ -87,8 +87,8 @@
     </item>
     <item>
       <title>Workbench drops its legacy Gemini CLI, plus Apigee X and Cloud Tasks</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-03/</link>
-      <description>December 3, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-03/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-03/</link>
+      <description>&lt;p&gt;December 3, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-03/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/workbench/release-notes#December_03_2026&quot;&gt;Agent Platform Workbench release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/apigee/docs/release-notes#December_03_2026&quot;&gt;Apigee X December 3 release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/integration-connectors/docs/release-notes#December_03_2026&quot;&gt;Integration Connectors release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://science.nasa.gov/missions/pioneer/pioneer-10-sends-last-signal/&quot;&gt;NASA: Pioneer 10 approaches Jupiter&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-03/</guid>
       <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
       <itunes:duration>00:01:40</itunes:duration>
@@ -97,8 +97,8 @@
     </item>
     <item>
       <title>Looker’s upgrade deadline, post-quantum mesh TLS, and CDN images</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-02/</link>
-      <description>December 2, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-02/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-02/</link>
+      <description>&lt;p&gt;December 2, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-02/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/looker/docs/release-notes&quot;&gt;Looker maintenance and upgrade targets&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/release-notes#December_02_2026&quot;&gt;Cloud Service Mesh December 2 release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/cdn/docs/release-notes#December_02_2026&quot;&gt;Cloud CDN image optimization&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-02/</guid>
       <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
       <itunes:duration>00:01:36</itunes:duration>
@@ -107,8 +107,8 @@
     </item>
     <item>
       <title>Previously in Google Cloud</title>
-      <link>https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-01/</link>
-      <description>December 1, 2026 coverage: An independent Google Cloud audio briefing. Listen to the December 1, 2026 episode or read the transcript. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-01/</description>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-01/</link>
+      <description>&lt;p&gt;December 1, 2026 coverage: An independent Google Cloud audio briefing. Listen to the December 1, 2026 episode or read the transcript. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-01/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/managed-spark/docs/concepts/versions/spark-runtime-4.0&quot;&gt;Managed Spark 4.0 runtime and timeout&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/spanner/docs/release-notes/#December_01_2026&quot;&gt;Spanner release notes: visual graph modeling&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/release-notes#December_01_2026&quot;&gt;Google Cloud release notes: December 1 BigQuery preview&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://corporate.ford.com/articles/history/moving-assembly-line/&quot;&gt;Ford: the moving assembly line&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-01/</guid>
       <pubDate>Tue, 08 Dec 2026 13:43:17 +0000</pubDate>
       <itunes:duration>00:02:28</itunes:duration>
