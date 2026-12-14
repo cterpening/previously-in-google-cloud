@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Google SecOps opens a migration path for custom SOAR calls</title>
+      <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-13/</link>
+      <description>&lt;p&gt;Google Security Operations published a migration path for custom SOAR calls. Review custom integrations and approval-link handling before making changes.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-13/"&gt;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-13/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Google Cloud release notes, December 13 - &lt;a href="https://docs.cloud.google.com/release-notes#December_13_2026"&gt;https://docs.cloud.google.com/release-notes#December_13_2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Google Security Operations release notes and approval-link guidance - &lt;a href="https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_08_2026"&gt;https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_08_2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-13/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:02:02 +0000</pubDate>
+      <itunes:duration>00:01:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-13.mp3" length="1415841" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Bigtable’s in-memory tier goes GA</title>
       <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-11/</link>
       <description>&lt;p&gt;December 11, 2026 coverage: Bigtable’s in-memory tier goes GA. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/release-notes#December_11_2026&quot;&gt;Google Cloud: December 11 release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/bigtable/docs/release-notes&quot;&gt;Google Cloud: Bigtable release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/kubernetes-engine/docs/security-bulletins&quot;&gt;Google Cloud: GKE security bulletins&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
