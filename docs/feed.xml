@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Google Cloud CLI drops Python 3.10 support</title>
+  <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-15/</link>
+  <description>&lt;p&gt;Google Cloud CLI 596.0.0 raises the supported Python floor and announces upcoming changes for automation runners.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-15/"&gt;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-15/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Google Cloud: December 15 Cloud SDK release notes - &lt;a href="https://docs.cloud.google.com/release-notes#December_15_2026"&gt;https://docs.cloud.google.com/release-notes#December_15_2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Previously in Dev Tools - &lt;a href="https://dev-tools.previouslyinpodcasts.com/"&gt;https://dev-tools.previouslyinpodcasts.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-google-cloud/episodes/2026-12-15/</guid>
+  <pubDate>Wed, 16 Dec 2026 08:06:02 +0000</pubDate>
+  <itunes:duration>00:01:21</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-google-cloud/assets/previously-in-google-cloud-2026-12-15.mp3" length="968110" type="audio/mpeg" />
+</item>
+    <item>
   <title>Dialogflow CX exports stop carrying raw credentials</title>
   <link>https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-14/</link>
   <description>&lt;p&gt;Dialogflow CX no longer puts raw authentication secrets in exports. Review webhook and tool restore tests and move affected credentials to Secret Manager.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://google-cloud.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Google Cloud: December 14 release notes - &lt;a href="https://docs.cloud.google.com/release-notes#December_14_2026"&gt;https://docs.cloud.google.com/release-notes#December_14_2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
